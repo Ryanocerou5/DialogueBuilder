@@ -1,0 +1,219 @@
+/* --- HEADER --- */
+/*#region*/
+
+.headerContainer {
+    top: 0;
+    width: 100%;
+    height: auto;
+    background-color: #181843;
+    display: flex;
+    flex-direction: row;
+}
+
+.titleContainer {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.title {
+    margin: 10px;
+    font-size: 20pt;
+}
+
+.spacerContainer {
+    flex: 3;
+}
+
+.toolbarContainer {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.toolbarContainer > * {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    cursor: pointer;
+}
+.toolbarContainer > * > * {
+    cursor: pointer;
+}
+.addPassageContainer {
+    background-color: #3d9d2f;
+}
+.editPassageContainer {
+    background-color: #28751d;
+}
+.fileOptionsContainer {
+    background-color: #1b4915;
+}
+
+/*#endregion*/
+
+/* --- VIEWPORT --- */
+/*#region*/
+
+.viewportContainer {
+    width: 100vw;
+    height: 90vh;
+    overflow: hidden;
+    position: relative;
+    cursor: default;
+}
+.viewportContainer:active {
+    cursor: grabbing;
+}
+
+.connectionsCanvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.worldContainer {
+    transform-origin: 0 0;
+    position: absolute;
+    width: 3000px;
+    height: 3000px;
+
+    background-image: radial-gradient(circle, #0b0b3c 1px, transparent 1px);
+    background-size: 20px 20px;
+    z-index: 1;
+}
+
+/*#endregion*/
+
+/* --- PASSAGE --- */
+/*#region*/
+
+.passageContainer {
+    position: absolute;
+    width: 40px;
+    height: 20px;
+    background: #4da3ff;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 4pt;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-sizing: border-box;
+
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
+
+.passageHovered {
+    border: 1px solid #ddc649;
+}
+
+.passageSelected {
+    border: 1px solid #ff6f00;
+}
+
+/*#endregion*/
+
+/* --- PASSAGE EDITOR --- */
+/*#region*/
+
+input:disabled {
+    background-color: #642e2e;
+}
+
+.passageEditorContainer {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #43435e;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #20202f;
+    border-radius: 10px;
+    z-index: 100;
+}
+
+.passageEditorContainer > * {
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.passageEditorContainer h2 {
+    margin: 0;
+    background-color: #5d5d8e;
+    border-bottom: 2px solid #20202f;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.passageEditorIDs {
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px; 
+}
+
+.passageEditorContentsContainer {
+    width: 100%;
+}
+
+.passageEditorActions {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 10px;
+}
+
+.passageEditorChoice {
+    background-color: #61617e;
+    border: 2px solid #20202f;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+}
+.passageEditorChoice label {
+    margin-left: 10px;
+}
+.passageChoiceHeader {
+    margin: 0;
+    margin-bottom: 10px;
+}
+/*#endregion*/
+
+/* --- NEW SECTION --- */
+/*#region*/
+
+/*#endregion*/
+
+/* --- NEW SECTION --- */
+/*#region*/
+
+/*#endregion*/
+
+/* --- NEW SECTION --- */
+/*#region*/
+
+/*#endregion*/
+
+/* --- NEW SECTION --- */
+/*#region*/
+
+/*#endregion*/
+
+/* --- NEW SECTION --- */
+/*#region*/
+
+/*#endregion*/
